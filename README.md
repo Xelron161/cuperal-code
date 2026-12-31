@@ -18,4 +18,4 @@ If you don't have Python Requests installed, do it now with `pip install request
 Before running Cuperal Code, make sure your API endpoint is available.
 
 ## Snapshot
-!(Cuperal Code snapshot)[snapshot.png]
+![Cuperal Code snapshot](snapshot.png)
