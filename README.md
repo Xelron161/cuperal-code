@@ -8,7 +8,7 @@ Cuperal Code is a lightweight TUI coding agent built around Ollama and small LMs
 - `read_file` tool
 
 ## Why Cuperal Code?
-Cuperal Code is completely free and fully built in Python. Also, its highest RAM usage is 50 megabytes.
+Cuperal Code is completely free and fully built in Python. Also, its highest RAM usage is only 50 megabytes.
 
 ## How to run Cuperal Code
 Starting Cuperal Code is as simple as this!
