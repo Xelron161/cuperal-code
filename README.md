@@ -20,3 +20,4 @@ Before running Cuperal Code, make sure your API endpoint is available.
 
 ## Snapshot
 ![Cuperal Code snapshot](snapshot.png)
+*\*Image of Cuperal Code v1.0*
