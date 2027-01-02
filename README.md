@@ -23,4 +23,4 @@ Before running Cuperal Code, make sure your API endpoint is available.
 *\*Image of Cuperal Code v1.0*
 
 ## Official website
-![](https://cuperal-code.netlify.app)
+[](https://cuperal-code.netlify.app)
